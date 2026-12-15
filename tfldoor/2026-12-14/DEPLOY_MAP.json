@@ -1,0 +1,78 @@
+{
+  "quote.webp": {
+    "server": "server1",
+    "docroot": "/var/www/WoodLanding",
+    "rel": "img/share/quote.webp",
+    "public": "https://www.tfldoor.com/img/share/quote.webp",
+    "pages": [
+      "https://www.tfldoor.com/quote"
+    ],
+    "meta_action": "already points here \u2014 file was 404"
+  },
+  "tfl-vs-melamine-card.webp": {
+    "server": "server1",
+    "docroot": "/var/www/WoodLanding",
+    "rel": "blog/img/share/tfl-vs-melamine-card.webp",
+    "also_jpg": "blog/img/share/tfl-vs-melamine-card.jpg",
+    "public": "https://www.tfldoor.com/blog/img/share/tfl-vs-melamine-card.webp",
+    "pages": [
+      "https://www.tfldoor.com/tfl-vs-melamine"
+    ],
+    "meta_action": "patch og:image to unique webp (was shared jpg)"
+  },
+  "how-to-tell-tfl-from-melamine-card.webp": {
+    "server": "server1",
+    "docroot": "/var/www/WoodLanding",
+    "rel": "blog/img/share/how-to-tell-tfl-from-melamine-card.webp",
+    "also_jpg": "blog/img/share/how-to-tell-tfl-from-melamine-card.jpg",
+    "public": "https://www.tfldoor.com/blog/img/share/how-to-tell-tfl-from-melamine-card.webp",
+    "pages": [
+      "https://www.tfldoor.com/how-to-tell-tfl-from-melamine"
+    ],
+    "meta_action": "patch og:image \u2014 was sharing tfl-vs-melamine-card.jpg"
+  },
+  "comparing-door-materials-card.webp": {
+    "server": "server1",
+    "docroot": "/var/www/WoodLanding",
+    "rel": "blog/img/share/comparing-door-materials-card.webp",
+    "also_jpg": "blog/img/share/comparing-door-materials-card.jpg",
+    "public": "https://www.tfldoor.com/blog/img/share/comparing-door-materials-card.webp",
+    "pages": [
+      "https://www.tfldoor.com/comparing-door-materials"
+    ],
+    "meta_action": "patch og:image \u2014 was sharing tfl-vs-melamine-card.jpg"
+  },
+  "shaker-cabinet-doors-card.webp": {
+    "server": "server1",
+    "docroot": "/var/www/WoodLanding",
+    "rel": "blog/img/share/shaker-cabinet-doors-card.webp",
+    "also_jpg": "blog/img/share/shaker-cabinet-doors-card.jpg",
+    "public": "https://www.tfldoor.com/blog/img/share/shaker-cabinet-doors-card.webp",
+    "pages": [
+      "https://www.tfldoor.com/shaker-cabinet-doors"
+    ],
+    "meta_action": "patch og:image \u2014 was sharing cabinet-door-styles-card.jpg"
+  },
+  "small-orders-card.webp": {
+    "server": "server1",
+    "docroot": "/var/www/WoodLanding",
+    "rel": "blog/img/share/small-orders-card.webp",
+    "also_jpg": "blog/img/share/small-orders-card.jpg",
+    "public": "https://www.tfldoor.com/blog/img/share/small-orders-card.webp",
+    "pages": [
+      "https://www.tfldoor.com/small-orders"
+    ],
+    "meta_action": "patch og:image \u2014 was sharing cabinet-door-styles-card.jpg"
+  },
+  "contact-card.webp": {
+    "server": "server1",
+    "docroot": "/var/www/WoodLanding",
+    "rel": "blog/img/share/contact-card.webp",
+    "also_jpg": "blog/img/share/contact-card.jpg",
+    "public": "https://www.tfldoor.com/blog/img/share/contact-card.webp",
+    "pages": [
+      "https://www.tfldoor.com/contact"
+    ],
+    "meta_action": "patch og:image \u2014 was sharing cabinet-door-styles-card.jpg"
+  }
+}
